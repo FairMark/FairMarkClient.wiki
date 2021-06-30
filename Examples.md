@@ -99,7 +99,7 @@
         public static CodesDto FMRetryCodesReceive(Guid orderId, string gtin, string blockID)
         {
             LogController.Logger.Info($"ЧЗ: ПОВТОРНОЕ Получение кодов по заказу {orderId.ToString()}; товар {gtin}; блок {blockID.ToString()}");
-            var codes = SUZInteractionController.OmsApiClient.RetryCodes(orderId.ToString(), gtin, blockID);
+            var codes = OmsApiClient.RetryCodes(orderId.ToString(), gtin, blockID);
             LogController.Logger.Info($"ЧЗ: ПОВТОРНО Получено {codes.Codes.Count} кодов");
             return codes;
         }
