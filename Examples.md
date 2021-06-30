@@ -27,4 +27,6 @@ var OmsApiClient = new OmsApiClient(
         private void Tracer(string arg1, object[] arg2)
         {
             LogController.Logger.Debug($"#####{string.Join("; ", arg2)}");
-        }`
+        }
+
+`
